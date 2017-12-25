@@ -1,4 +1,3 @@
-# Docotic.Pdf library
 Docotic.Pdf library is the PDF library for .NET (including .NET Core / .NET Standard).
 
 You can request evaluation license on the library page  
